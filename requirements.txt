@@ -1,7 +1,6 @@
 pandas
 numpy
 scikit-learn
-lightgbm
 statsmodels
 dowhy
 econml
